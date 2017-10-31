@@ -49,7 +49,7 @@ Generates:  .GDollar  object file, .exe, .dll, .C$ intermediate code  for  futhu
 <br>
 
 
-<p align="centre">  GDollar  Programming  Language  (C)   2017   All  Rights  Reserved <p>
+<p align="centre"> William InstituteofTechnology (C)   2017   All  Rights  Reserved <p>
 
 
 ***
