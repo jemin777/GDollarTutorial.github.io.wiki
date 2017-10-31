@@ -15,6 +15,16 @@ For   GDollar  HOME  Page  kindly  click  here
 https://jemin777.github.io/GDollarTutorial.github.io/HOME.html 
   
   
+ ABOUT  GDollar  Professional  Software
+ ======================================
+ 
+GDollar  Programming  Language  Professional  code: WRIT001-GDollarpl-SIT-001
+
+Extension  :  .Gdollar
+
+Generates:  .GDollar  object file, .exe, .dll, .C$ intermediate code  for  futhure  use...
+
+
 
 
 <br>
