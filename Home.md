@@ -14,20 +14,24 @@ For   GDollar  HOME  Page  kindly  click  here
 
 https://jemin777.github.io/GDollarTutorial.github.io/HOME.html 
   
-  GDollar Programming Language(GDollar) FEATURES:
+** GDollar Programming Language(GDollar) MAJOR  FEATURES:**
 
-->It is OpenSource.
-->Research
-->Compiler Design using JSLASH to Create a mini compiler with in a short period of time.
-->Security
-->Interactive with C# P.L or C# Technology
-->Intermediate Encoder
-->GDollar Advanced Concepts
-->Code obfuscation
-->Used in Software Development
-->It Prevent Code Stealing.
-->Focused on Protoype software.
-->Mainly used to create datastructures as fast as possible.
+
+
+
+* It is OpenSource.
+* Research
+* Compiler Design using JSLASH to Create a mini compiler with in a short period of time.
+* Security
+* Interactive with C# P.L or C# Technology
+* Intermediate Encoder
+* GDollar Advanced Concepts
+* Code obfuscation
+* Used in Software Development
+* It Prevent Code Stealing.
+* Focused on Prototype software.
+* Mainly used to create datastructures as fast as possible.
+
 
 
  ABOUT  GDollar  Professional  Software
@@ -47,3 +51,5 @@ Generates:  .GDollar  object file, .exe, .dll, .C$ intermediate code  for  futhu
 
 <p align="centre">  GDollar  Programming  Language  (C)   2017   All  Rights  Reserved <p>
 
+
+***
